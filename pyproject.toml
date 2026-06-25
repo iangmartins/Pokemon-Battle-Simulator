@@ -1,0 +1,11 @@
+[project]
+name = "poke-battle-sim"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12.3"
+dependencies = [
+    "inquirerpy==0.3.4",
+    "requests==2.34.2",
+    "rich==15.0.0",
+]
